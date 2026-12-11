@@ -396,7 +396,7 @@
     "@aws-sdk/lib-storage": "^3.1017.0",
     "@smithy/node-http-handler": "4.9.7",
     "drizzle-orm": "^0.45.1",
-    "fast-xml-parser": "^5.10.1",
+    "fast-xml-parser": "^5.12.1",
     "fflate": "0.8.3",
     "next": "16.4.2",
     "pg": "^8.16.3",
